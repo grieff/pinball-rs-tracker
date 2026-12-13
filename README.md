@@ -2,7 +2,7 @@
 
 Track which of the 205 Pokémon you've caught in *Pokémon Pinball: Ruby & Sapphire* (GBA), and see exactly how to get the ones you're missing.
 
-**Live:** Not available yet
+**Live:** https://pinball-rs-tracker.vcondea.workers.dev/
 
 ![Screenshot](screenshot.png)
 
