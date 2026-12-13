@@ -15,6 +15,19 @@ Track which of the 205 Pokémon you've caught in *Pokémon Pinball: Ruby & Sapph
 - "Where to go next": missing Pokémon per area, to plan your next game
 - Progress saved in the browser, with a backup code to move it between devices
 
+## How it works
+
+- **Data apart from logic.** `data.js` holds the game data as compact tables (areas, eggs,
+  evolutions, special cases). `app.js` combines them into one entry per Pokémon when the page loads,
+  so fixing a location means editing one line of data, never the UI code.
+- **Evolution chains.** For evolved Pokémon, the app walks back up the chain to the base form
+  to show the area where you need to start.
+- **Saving progress.** Caught Pokémon are kept as a set of Dex numbers in `localStorage`.
+  The backup code is that list encoded in Base64, so you can paste it into another browser
+  or device to move your progress. No account or server needed.
+- **No build step.** Plain ES modules served as static files, hosted for free on
+  Cloudflare Workers.
+
 ## Tech
 
 Plain HTML, CSS and JavaScript (ES modules), no frameworks or build step.
